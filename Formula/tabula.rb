@@ -3,6 +3,7 @@ class Tabula < Formula
   homepage "https://github.com/MYAN-DEVELOPMENTS/tabula"
   url "https://github.com/MYAN-DEVELOPMENTS/tabula/releases/download/v0.1.5/Tabula-v0.1.5-macos-arm64.zip"
   sha256 "a15b373f3a6cc3d99937c8bf890265e171f4ac832287bdfda3dd7000abbe1048"
+  revision 1
 
   depends_on arch: :arm64
   depends_on macos: :ventura
@@ -13,7 +14,13 @@ class Tabula < Formula
     else
       (libexec/"Tabula.app").install "Contents"
     end
-    (bin/"tabula").write_exec_script libexec/"Tabula.app/Contents/MacOS/Tabula"
+    bin.mkpath
+    launcher = bin/"tabula"
+    launcher.write <<~SH
+      #!/bin/sh
+      exec "#{opt_libexec}/Tabula.app/Contents/MacOS/Tabula" "$@"
+    SH
+    launcher.chmod 0755
   end
 
   service do
