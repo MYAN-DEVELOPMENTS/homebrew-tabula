@@ -1,0 +1,14 @@
+README.md
+  h_14fecac1c7bfa8 3,7-9,14,20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fb49f2c455fa90ccbccf244b11d9df7d00eaf0df",
+  "prompts": {},
+  "humans": {
+    "h_14fecac1c7bfa8": {
+      "author": "Matthew Thomas <matthew.thomas@multiplayerwizards.io>"
+    }
+  }
+}
