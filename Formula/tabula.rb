@@ -1,8 +1,8 @@
 class Tabula < Formula
   desc "i3-style tiling window manager for macOS"
   homepage "https://github.com/MYAN-DEVELOPMENTS/tabula"
-  url "https://github.com/MYAN-DEVELOPMENTS/tabula/releases/download/v0.1.7/Tabula-v0.1.7-macos-arm64.zip"
-  sha256 "6b2de12b937bb76121817826f5244d90b71afaa230402ddd4c67c353149e0155"
+  url "https://github.com/MYAN-DEVELOPMENTS/tabula/releases/download/v0.1.8/Tabula-v0.1.8-macos-arm64.zip"
+  sha256 "3b63af3b6fbb305e4bd6ec9ec6896500e0393df2f2aeda73064e310ec6bc5649"
 
   depends_on arch: :arm64
   depends_on macos: :ventura
