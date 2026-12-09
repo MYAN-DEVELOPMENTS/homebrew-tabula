@@ -1,0 +1,14 @@
+Formula/tabula.rb
+  h_14fecac1c7bfa8 4-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "48e74df50c40554640d255eafdba39a0c804f812",
+  "prompts": {},
+  "humans": {
+    "h_14fecac1c7bfa8": {
+      "author": "Matthew Thomas <matthew.thomas@multiplayerwizards.io>"
+    }
+  }
+}
